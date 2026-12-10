@@ -6,4 +6,9 @@ from . import views
 # Fungsi : Memetakan URL '/', '/post/<id>/', dan '/about/' ke views.py
 # Aksi   : Tempel (paste) kode Langkah 6A tepat di bawah garis ini:
 # ---------------------------------------------------------------------
-urlpatterns = []
+urlpatterns = [
+    path('', views.post_list, name='home'),
+    path('post/<int:id>/', views.post_detail, name='post_detail'),
+    path('about/', views.about, name='about'),
+    ]
+
